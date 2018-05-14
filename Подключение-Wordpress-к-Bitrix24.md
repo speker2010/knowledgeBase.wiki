@@ -1,7 +1,7 @@
 <h2>Поключение Wordpress к Bitrix24</h2>
  <div>отправка заявок из формы в лиды Битрикса24</div><div>
 </div><div>файл Bitrix24Webhook.php</div> содержимое файла<div>
-    `urlRest = $url_rest;
+    urlRest = $url_rest;
     }
 
     public function call($method = &#039;crm.lead.add&#039;, array $data)
@@ -35,7 +35,7 @@
         return true;
 
     }
-`
+
 
 </div>Далее код вставляемый в functions.php в конкретном случае в функции валидации и отправки письма из самописной формы отправляемой через ajax<div>
 </div><div>
