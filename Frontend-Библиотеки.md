@@ -4,6 +4,9 @@
 <h2>Визуализация данных</h2>
  <a href="http://www.chartjs.org" target="_blank" >chart.js. Всякие графики и прочее на js</a><div><a href="https://github.com/d3/d3" target="_blank" >Js библиотека для визуализации данных</a></div><div><a href="https://github.com/showcases/data-visualization" target="_blank" >Подборка для разных языков программирования</a></div> 
 <h2>Формы ввода</h2>
+
+ace editor - редактор кода для web
+
  <div>jQuery UI selectMenu - плагин для создания кастомных select'ов</div><div>jQuery Select 2 - хороший плагин для создания кастомных select'ов</div><div>rangeslider.js - хорошо кастомизируемый плагин для создания input:range с блекджеком и ползунками</div><div><a href="https://github.com/seiyria/bootstrap-slider" target="_blank" >bootsrap-slider</a> - плагин для создания range-slider</div><div>jQuery.maskedinput - плагин для масок ввода</div><div><a href="https://github.com/RobinHerbots/Inputmask" target="_blank" >jQuery.inputMaks</a> лучше чем jquery.maskedinput ведет себя, и возможностей намного больше, но может быть сложным</div> 
 <h2>Навигация</h2>
  <div>slideout.js - плагин для создания бокового меню, реагирует на slide по экрану(пальцем смахивается)</div> 
