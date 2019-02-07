@@ -1,0 +1,1 @@
+https://habr.com/ru/post/439162/ как дебажить в devtools
